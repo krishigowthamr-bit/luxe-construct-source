@@ -9,8 +9,9 @@ import Awards from './components/sections/Awards';
 import Testimonials from './components/sections/Testimonials';
 import Stats from './components/sections/Stats';
 import Contact from './components/sections/Contact';
-import Footer from './components/Footer';
 import ScrollToTop from './components/ui/ScrollToTop';
+import Footer from './components/Footer';
+
 
 export default function App() {
   return (
